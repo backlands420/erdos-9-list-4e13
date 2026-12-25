@@ -1,0 +1,4 @@
+membership: 3601 numbers, 3357072 differences, failures 0
+#9 k,l>=0: 3186 elements below X (n=1 counted: True)
+#10: odd o<X with b(o)=3: 3184 ; odd n needing exactly 3 powers: 3184 ; n<=X needing 4 powers: 3184 ; needing 5+: 0
+first needing 4: [1117175146, 2544265306, 3147056236, 3366991696, 3472109836] last: [39961374269476, 39986618936956, 39991611069916]
